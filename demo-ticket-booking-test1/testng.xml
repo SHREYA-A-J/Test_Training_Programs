@@ -1,0 +1,7 @@
+<suite name="CucumberSuite">
+    <test name="TicketBooking">
+        <classes>
+            <class name="com.demo.runner.TestRunner"/>
+        </classes>
+    </test>
+</suite>

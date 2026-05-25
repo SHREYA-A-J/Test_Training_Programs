@@ -1,0 +1,11 @@
+<!DOCTYPEsuiteSYSTEM"https://testng.org/testng-1.0.dtd">
+<suitename="TheInternetPOMSuite"parallel="false">
+<listeners>
+<listenerclass-name="com.training.theinternet.listeners.TestListener"/>
+</listeners>
+<testname="LoginTests">
+<classes>
+<classname="com.training.theinternet.tests.LoginTest"/>
+</classes>
+</test>
+</suite>

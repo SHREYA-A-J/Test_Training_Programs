@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-23T17:32:28 IST" name="TheInternetPOMSuite" finished-at="2026-03-23T17:33:01 IST" duration-ms="33004">
+    <groups>
+    </groups>
+    <test started-at="2026-03-23T17:32:28 IST" name="LoginTests" finished-at="2026-03-23T17:33:01 IST" duration-ms="33004">
+      <class name="com.training.theinternet.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:32:29 IST" name="setUp" finished-at="2026-03-23T17:32:31 IST" duration-ms="2276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLoginFunctionality(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:32:31 IST" name="verifyLoginFunctionality" data-provider="LoginData" finished-at="2026-03-23T17:32:40 IST" duration-ms="8632" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tomsmith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[SuperSecretPassword!]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[You logged into a secure area!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:32:40 IST" name="tearDown" finished-at="2026-03-23T17:32:40 IST" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:32:40 IST" name="setUp" finished-at="2026-03-23T17:32:42 IST" duration-ms="1747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLoginFunctionality(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:32:42 IST" name="verifyLoginFunctionality" data-provider="LoginData" finished-at="2026-03-23T17:32:51 IST" duration-ms="8589" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wronguser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[SuperSecretPassword!]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invaild]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Your username is invalid!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:32:51 IST" name="tearDown" finished-at="2026-03-23T17:32:51 IST" duration-ms="280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:32:51 IST" name="setUp" finished-at="2026-03-23T17:32:52 IST" duration-ms="1608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLoginFunctionality(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:32:52 IST" name="verifyLoginFunctionality" data-provider="LoginData" finished-at="2026-03-23T17:33:01 IST" duration-ms="8525" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tomsmith ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongpass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invaild]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Your username is invalid!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.training.theinternet.tests.LoginTest@557a1e2d]" started-at="2026-03-23T17:33:01 IST" name="tearDown" finished-at="2026-03-23T17:33:01 IST" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.training.theinternet.tests.LoginTest -->
+    </test> <!-- LoginTests -->
+  </suite> <!-- TheInternetPOMSuite -->
+</testng-results>

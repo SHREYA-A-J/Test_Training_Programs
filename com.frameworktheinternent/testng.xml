@@ -1,0 +1,12 @@
+
+<suite name="TheInternetPOMSuite" parallel="false">
+  <listeners>
+    <listener class-name="com.training.theinternet.listeners.TestListener"/>
+  </listeners>
+
+  <test name="LoginTests">
+    <classes>
+      <class name="com.training.theinternet.tests.LoginTest"/>
+    </classes>
+  </test>
+</suite>

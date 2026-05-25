@@ -1,0 +1,14 @@
+<suite name ="Freshers-TestNG-Suite">
+<test name="Calculator Tests">
+<classes>
+<class name="test.CalculatorTest"/>
+</classes>
+</test>
+
+<test name ="Calculator Divide Tests">
+<classes>
+<class name="test.CalculatorDivideTest"/>
+</classes>
+
+</test>
+</suite>

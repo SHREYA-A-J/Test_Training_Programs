@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-26T17:57:55 IST" name="Default suite" finished-at="2026-03-26T17:57:58 IST" duration-ms="3596">
+    <groups>
+    </groups>
+    <test started-at="2026-03-26T17:57:55 IST" name="Default test" finished-at="2026-03-26T17:57:58 IST" duration-ms="3596">
+      <class name="com.training.tests.Apiitests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.training.tests.Apiitests@185a6e9]" started-at="2026-03-26T17:57:55 IST" name="setup" finished-at="2026-03-26T17:57:55 IST" duration-ms="424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="demo_DELETE()[pri:0, instance:com.training.tests.Apiitests@185a6e9]" started-at="2026-03-26T17:57:55 IST" name="demo_DELETE" finished-at="2026-03-26T17:57:57 IST" duration-ms="1584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demo_DELETE -->
+        <test-method signature="demo_GET()[pri:0, instance:com.training.tests.Apiitests@185a6e9]" started-at="2026-03-26T17:57:57 IST" name="demo_GET" finished-at="2026-03-26T17:57:57 IST" duration-ms="504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demo_GET -->
+        <test-method signature="demo_POST()[pri:0, instance:com.training.tests.Apiitests@185a6e9]" started-at="2026-03-26T17:57:57 IST" name="demo_POST" finished-at="2026-03-26T17:57:57 IST" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demo_POST -->
+        <test-method signature="demo_PUT()[pri:0, instance:com.training.tests.Apiitests@185a6e9]" started-at="2026-03-26T17:57:57 IST" name="demo_PUT" finished-at="2026-03-26T17:57:58 IST" duration-ms="721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demo_PUT -->
+      </class> <!-- com.training.tests.Apiitests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

@@ -1,0 +1,1177 @@
+2026-03-23 16:34:57 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:34:57 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:34:57 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.RuntimeException: java.lang.RuntimeException: Unable to read test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:58)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:809)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Unable to read test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+	at com.training.theinternet.utils.ExcelReader.getSheetData(ExcelReader.java:49)
+	at com.training.theinternet.tests.LoginTest.getLoginData(LoginTest.java:22)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:54)
+	... 25 more
+Caused by: org.apache.poi.EmptyFileException: The supplied file was empty (zero bytes long)
+	at org.apache.poi.util.IOUtils.peekFirstNBytes(IOUtils.java:149)
+	at org.apache.poi.poifs.filesystem.FileMagic.valueOf(FileMagic.java:209)
+	at org.apache.poi.openxml4j.opc.internal.ZipHelper.verifyZipHeader(ZipHelper.java:144)
+	at org.apache.poi.openxml4j.opc.internal.ZipHelper.openZipStream(ZipHelper.java:188)
+	at org.apache.poi.openxml4j.opc.ZipPackage.<init>(ZipPackage.java:156)
+	at org.apache.poi.openxml4j.opc.OPCPackage.open(OPCPackage.java:351)
+	at org.apache.poi.ooxml.util.PackageHelper.open(PackageHelper.java:64)
+	at org.apache.poi.xssf.usermodel.XSSFWorkbook.<init>(XSSFWorkbook.java:313)
+	at org.apache.poi.xssf.usermodel.XSSFWorkbook.<init>(XSSFWorkbook.java:287)
+	at com.training.theinternet.utils.ExcelReader.getSheetData(ExcelReader.java:31)
+	... 33 more
+2026-03-23 16:34:57 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:41:16 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:41:16 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:41:17 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.RuntimeException: java.lang.RuntimeException: Unable to read test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:58)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:809)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Unable to read test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+	at com.training.theinternet.utils.ExcelReader.getSheetData(ExcelReader.java:49)
+	at com.training.theinternet.tests.LoginTest.getLoginData(LoginTest.java:22)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:54)
+	... 25 more
+Caused by: java.lang.RuntimeException: Sheet not found in excel file: LoginData
+	at com.training.theinternet.utils.ExcelReader.getSheetData(ExcelReader.java:34)
+	... 33 more
+2026-03-23 16:41:17 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:41:55 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:41:55 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:41:55 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.RuntimeException: java.lang.RuntimeException: Unable to read test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:58)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:809)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Unable to read test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+	at com.training.theinternet.utils.ExcelReader.getSheetData(ExcelReader.java:49)
+	at com.training.theinternet.tests.LoginTest.getLoginData(LoginTest.java:22)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:54)
+	... 25 more
+Caused by: java.lang.RuntimeException: Sheet not found in excel file: LoginData
+	at com.training.theinternet.utils.ExcelReader.getSheetData(ExcelReader.java:34)
+	... 33 more
+2026-03-23 16:41:55 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:42:59 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:42:59 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:42:59 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 16:42:59 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:43:06 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:43:06 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:43:06 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:43:06 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 16:43:06 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:43:08 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 16:43:08 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:43:18 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: username (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\SATISH~1.PAT\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58079}, goog:processID: 13700, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58079/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25fdb99a5e5dbdcacdc89edc0ca84a68
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.training.theinternet.pages.BasePage.type(BasePage.java:29)
+	at com.training.theinternet.pages.LoginPage.loginWithValidCredentials(LoginPage.java:28)
+	at com.training.theinternet.tests.LoginTest.verifyLoginFunctionality(LoginTest.java:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-03-23 16:43:19 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25fdb99a5e5dbdcacdc89edc0ca84a68, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\SATISH~1.PAT\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58079}, goog:processID: 13700, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58079/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25fdb99a5e5dbdcacdc89edc0ca84a68
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:350)
+	at com.training.theinternet.base.BaseTest.captureScreenshot(BaseTest.java:74)
+	at com.training.theinternet.listeners.TestListener.onTestFailure(TestListener.java:50)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError
+	at java.net.http/jdk.internal.net.http.ResponseSubscribers$HttpResponseInputStream.read(ResponseSubscribers.java:408)
+	at java.base/java.io.InputStream.readNBytes(InputStream.java:396)
+	at java.base/java.io.InputStream.readAllBytes(InputStream.java:333)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.readResponseBody(JdkHttpMessages.java:197)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.extractContent(JdkHttpMessages.java:190)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.createResponse(JdkHttpMessages.java:164)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:495)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:44)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:388)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+2026-03-23 16:43:20 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:44:21 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:44:21 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:44:22 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 16:44:22 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:44:24 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:44:24 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:44:24 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:44:24 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 16:44:24 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:44:32 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 16:44:32 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:44:32 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:44:32 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:44:34 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 16:44:34 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 16:44:34 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 16:44:34 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 16:44:34 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 16:44:34 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.AssertionError: Logout did not bring user back to login page. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.theinternet.tests.LoginTest.verifyLoginFunctionality(LoginTest.java:43)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-03-23 16:44:34 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8724d8e4a91d922222c7922bc86d5d18, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\SATISH~1.PAT\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49466}, goog:processID: 12532, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49466/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8724d8e4a91d922222c7922bc86d5d18
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:350)
+	at com.training.theinternet.base.BaseTest.captureScreenshot(BaseTest.java:74)
+	at com.training.theinternet.listeners.TestListener.onTestFailure(TestListener.java:50)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError
+	at java.net.http/jdk.internal.net.http.ResponseSubscribers$HttpResponseInputStream.read(ResponseSubscribers.java:408)
+	at java.base/java.io.InputStream.readNBytes(InputStream.java:396)
+	at java.base/java.io.InputStream.readAllBytes(InputStream.java:333)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.readResponseBody(JdkHttpMessages.java:197)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.extractContent(JdkHttpMessages.java:190)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.createResponse(JdkHttpMessages.java:164)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:495)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:44)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:388)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+2026-03-23 16:44:34 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:44:55 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:44:55 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:44:56 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 16:44:56 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:44:58 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:44:58 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:44:58 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:44:58 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 16:44:58 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:45:07 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 16:45:07 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:45:07 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:45:07 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:45:08 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 16:45:08 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 16:45:08 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 16:45:08 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 16:45:08 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 16:45:09 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 16:45:09 INFO  [main] BaseTest - Closing browser
+2026-03-23 16:45:09 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 16:45:09 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:45:11 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:45:11 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:45:11 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:45:11 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 16:45:11 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:45:18 INFO  [main] LoginPage - Attempting invalid login with username: wronguser
+2026-03-23 16:45:18 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:45:18 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:45:19 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:45:20 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 16:45:20 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.AssertionError: Expected error message was not displayed. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.theinternet.tests.LoginTest.verifyLoginFunctionality(LoginTest.java:50)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-03-23 16:45:20 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [74f971d0e486a885b34f4268621e968b, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\SATISH~1.PAT\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57057}, goog:processID: 22676, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57057/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 74f971d0e486a885b34f4268621e968b
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:350)
+	at com.training.theinternet.base.BaseTest.captureScreenshot(BaseTest.java:74)
+	at com.training.theinternet.listeners.TestListener.onTestFailure(TestListener.java:50)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError
+	at java.net.http/jdk.internal.net.http.ResponseSubscribers$HttpResponseInputStream.read(ResponseSubscribers.java:408)
+	at java.base/java.io.InputStream.readNBytes(InputStream.java:396)
+	at java.base/java.io.InputStream.readAllBytes(InputStream.java:333)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.readResponseBody(JdkHttpMessages.java:197)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.extractContent(JdkHttpMessages.java:190)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.createResponse(JdkHttpMessages.java:164)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:495)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:44)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:388)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+2026-03-23 16:45:20 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:46:03 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:46:03 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:46:04 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 16:46:04 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:46:07 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:46:07 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:46:07 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:46:07 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 16:46:07 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:46:14 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 16:46:14 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:46:14 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:46:14 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:46:15 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 16:46:15 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 16:46:15 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 16:46:15 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 16:46:15 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 16:46:16 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.AssertionError: Logout did not bring user back to login page. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.theinternet.tests.LoginTest.verifyLoginFunctionality(LoginTest.java:43)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-03-23 16:46:16 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a03b372bcce98f4d761ce3565ec8f5b7, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\SATISH~1.PAT\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57543}, goog:processID: 21740, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57543/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a03b372bcce98f4d761ce3565ec8f5b7
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:350)
+	at com.training.theinternet.base.BaseTest.captureScreenshot(BaseTest.java:74)
+	at com.training.theinternet.listeners.TestListener.onTestFailure(TestListener.java:50)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError
+	at java.net.http/jdk.internal.net.http.ResponseSubscribers$HttpResponseInputStream.read(ResponseSubscribers.java:408)
+	at java.base/java.io.InputStream.readNBytes(InputStream.java:396)
+	at java.base/java.io.InputStream.readAllBytes(InputStream.java:333)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.readResponseBody(JdkHttpMessages.java:197)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.extractContent(JdkHttpMessages.java:190)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.createResponse(JdkHttpMessages.java:164)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:495)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:44)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:388)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+2026-03-23 16:46:16 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:46:45 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:46:45 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:46:46 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 16:46:46 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:46:48 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:46:48 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:46:48 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:46:48 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 16:46:48 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:46:54 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 16:46:54 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:46:55 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:46:55 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:46:56 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 16:46:56 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 16:46:56 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 16:46:56 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 16:46:56 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 16:46:57 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 16:46:57 INFO  [main] BaseTest - Closing browser
+2026-03-23 16:46:57 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 16:46:57 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:46:59 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:46:59 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:46:59 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:46:59 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 16:46:59 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:47:06 INFO  [main] LoginPage - Attempting invalid login with username: wronguser
+2026-03-23 16:47:06 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:47:07 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:47:07 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:47:07 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 16:47:08 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.AssertionError: Expected error message was not displayed. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.theinternet.tests.LoginTest.verifyLoginFunctionality(LoginTest.java:50)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-03-23 16:47:08 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2274a68f02550ed2cdc0f55fbbf943c6, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\SATISH~1.PAT\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55663}, goog:processID: 14748, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55663/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2274a68f02550ed2cdc0f55fbbf943c6
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:350)
+	at com.training.theinternet.base.BaseTest.captureScreenshot(BaseTest.java:74)
+	at com.training.theinternet.listeners.TestListener.onTestFailure(TestListener.java:50)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError
+	at java.net.http/jdk.internal.net.http.ResponseSubscribers$HttpResponseInputStream.read(ResponseSubscribers.java:408)
+	at java.base/java.io.InputStream.readNBytes(InputStream.java:396)
+	at java.base/java.io.InputStream.readAllBytes(InputStream.java:333)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.readResponseBody(JdkHttpMessages.java:197)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.extractContent(JdkHttpMessages.java:190)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.createResponse(JdkHttpMessages.java:164)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:495)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:44)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:388)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+2026-03-23 16:47:08 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:49:04 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:49:04 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:49:05 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 16:49:05 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:49:08 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:49:08 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:49:08 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:49:08 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 16:49:08 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:49:17 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 16:49:17 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:49:17 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:49:17 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:49:18 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 16:49:18 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 16:49:18 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 16:49:18 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 16:49:18 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 16:49:19 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 16:49:19 INFO  [main] BaseTest - Closing browser
+2026-03-23 16:49:20 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 16:49:20 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:49:22 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:49:22 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:49:22 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:49:22 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 16:49:22 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:49:30 INFO  [main] LoginPage - Attempting invalid login with username: wronguser
+2026-03-23 16:49:30 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:49:30 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:49:30 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:49:31 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 16:49:31 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.AssertionError: Expected error message was not displayed. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.theinternet.tests.LoginTest.verifyLoginFunctionality(LoginTest.java:50)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-03-23 16:49:31 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1005a745353b65893425cba362280692, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\SATISH~1.PAT\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59366}, goog:processID: 13124, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59366/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1005a745353b65893425cba362280692
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:350)
+	at com.training.theinternet.base.BaseTest.captureScreenshot(BaseTest.java:74)
+	at com.training.theinternet.listeners.TestListener.onTestFailure(TestListener.java:50)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError
+	at java.net.http/jdk.internal.net.http.ResponseSubscribers$HttpResponseInputStream.read(ResponseSubscribers.java:408)
+	at java.base/java.io.InputStream.readNBytes(InputStream.java:396)
+	at java.base/java.io.InputStream.readAllBytes(InputStream.java:333)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.readResponseBody(JdkHttpMessages.java:197)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.extractContent(JdkHttpMessages.java:190)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.createResponse(JdkHttpMessages.java:164)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:495)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:44)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:388)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+2026-03-23 16:49:31 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:52:49 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:52:49 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:52:50 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 16:52:50 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:52:52 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:52:52 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:52:52 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:52:52 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 16:52:52 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:53:00 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 16:53:00 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:53:00 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:53:00 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:53:01 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 16:53:01 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 16:53:01 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 16:53:01 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 16:53:01 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 16:53:02 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 16:53:02 INFO  [main] BaseTest - Closing browser
+2026-03-23 16:53:02 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 16:53:02 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:53:04 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:53:04 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:53:04 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:53:04 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 16:53:04 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:53:12 INFO  [main] LoginPage - Attempting invalid login with username: wronguser
+2026-03-23 16:53:12 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:53:12 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:53:12 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:53:13 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 16:53:13 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 16:53:13 INFO  [main] BaseTest - Closing browser
+2026-03-23 16:53:14 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 16:53:14 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:53:16 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:53:16 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:53:16 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:53:16 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 16:53:16 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:53:24 INFO  [main] LoginPage - Attempting invalid login with username: tomsmith 
+2026-03-23 16:53:24 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:53:24 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:53:24 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:53:25 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 16:53:25 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.AssertionError: Expected error message was not displayed. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.theinternet.tests.LoginTest.verifyLoginFunctionality(LoginTest.java:50)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-03-23 16:53:25 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c4b2bda0340eeed0c5efc50ad9bca1cb, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\SATISH~1.PAT\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53686}, goog:processID: 25292, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53686/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c4b2bda0340eeed0c5efc50ad9bca1cb
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:350)
+	at com.training.theinternet.base.BaseTest.captureScreenshot(BaseTest.java:74)
+	at com.training.theinternet.listeners.TestListener.onTestFailure(TestListener.java:50)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError
+	at java.net.http/jdk.internal.net.http.ResponseSubscribers$HttpResponseInputStream.read(ResponseSubscribers.java:408)
+	at java.base/java.io.InputStream.readNBytes(InputStream.java:396)
+	at java.base/java.io.InputStream.readAllBytes(InputStream.java:333)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.readResponseBody(JdkHttpMessages.java:197)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.extractContent(JdkHttpMessages.java:190)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.createResponse(JdkHttpMessages.java:164)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:495)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:44)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:388)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+2026-03-23 16:53:26 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 16:54:24 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 16:54:24 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\satish.patil1\eclipse-workspace\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 16:54:25 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 16:54:25 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:54:28 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:54:28 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:54:28 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:54:28 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 16:54:28 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:54:34 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 16:54:34 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:54:34 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:54:34 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:54:35 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 16:54:35 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 16:54:35 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 16:54:35 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 16:54:35 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 16:54:36 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 16:54:36 INFO  [main] BaseTest - Closing browser
+2026-03-23 16:54:36 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 16:54:36 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:54:38 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:54:38 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:54:38 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:54:38 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 16:54:38 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:54:46 INFO  [main] LoginPage - Attempting invalid login with username: wronguser
+2026-03-23 16:54:46 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:54:47 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:54:47 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:54:47 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 16:54:47 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 16:54:47 INFO  [main] BaseTest - Closing browser
+2026-03-23 16:54:48 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 16:54:48 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 16:54:50 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 16:54:50 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 16:54:50 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 16:54:50 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 16:54:50 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 16:54:58 INFO  [main] LoginPage - Attempting invalid login with username: tomsmith 
+2026-03-23 16:54:58 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 16:54:58 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 16:54:58 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 16:54:59 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 16:54:59 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 16:54:59 INFO  [main] BaseTest - Closing browser
+2026-03-23 16:55:00 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 16:55:00 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 17:31:40 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 17:31:40 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\varshith.rs\Downloads\com.frameworktheinternent\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 17:31:41 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 17:31:41 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 17:31:44 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 17:31:44 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 17:31:44 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 17:31:44 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 17:31:44 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 17:31:51 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 17:31:51 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 17:31:52 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 17:31:52 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 17:31:53 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 17:31:53 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 17:31:53 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 17:31:53 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 17:31:53 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 17:31:53 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+java.lang.AssertionError: Logout did not bring user back to login page. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.theinternet.tests.LoginTest.verifyLoginFunctionality(LoginTest.java:43)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-03-23 17:31:54 ERROR [main] TestListener - Test failed: verifyLoginFunctionality
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.23'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [00decfcf30ace6a98ee5421dd2c6f080, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\varshith.rs\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53344}, goog:processID: 5492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53344/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 00decfcf30ace6a98ee5421dd2c6f080
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:592)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:350)
+	at com.training.theinternet.base.BaseTest.captureScreenshot(BaseTest.java:74)
+	at com.training.theinternet.listeners.TestListener.onTestFailure(TestListener.java:50)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError
+	at java.net.http/jdk.internal.net.http.ResponseSubscribers$HttpResponseInputStream.read(ResponseSubscribers.java:408)
+	at java.base/java.io.InputStream.readNBytes(InputStream.java:396)
+	at java.base/java.io.InputStream.readAllBytes(InputStream.java:333)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.readResponseBody(JdkHttpMessages.java:197)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.extractContent(JdkHttpMessages.java:190)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpMessages.createResponse(JdkHttpMessages.java:164)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:495)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:44)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$2(JdkHttpClient.java:388)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+2026-03-23 17:31:54 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
+2026-03-23 17:32:28 INFO  [main] TestListener - ===== Test Suite Started: LoginTests =====
+2026-03-23 17:32:29 INFO  [main] ExcelReader - Reading test data from excel file: C:\Users\varshith.rs\Downloads\com.frameworktheinternent\com.frameworktheinternent\testdata/LoginData.xlsx
+2026-03-23 17:32:29 INFO  [main] ExcelReader - Total data rows loaded from excel: 3
+2026-03-23 17:32:29 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 17:32:31 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 17:32:31 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 17:32:31 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 17:32:31 INFO  [main] LoginTest - Executing login test with expected result: valid
+2026-03-23 17:32:31 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 17:32:38 INFO  [main] LoginPage - Attempting valid login with username: tomsmith
+2026-03-23 17:32:38 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 17:32:38 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 17:32:38 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 17:32:39 INFO  [main] BasePage - Text captured from By.cssSelector: div.example h2 is: Secure Area
+2026-03-23 17:32:39 INFO  [main] SecureAreaPage - User on secure area page: true
+2026-03-23 17:32:39 INFO  [main] BasePage - Text captured from By.id: flash is: You logged into a secure area! ×
+2026-03-23 17:32:39 INFO  [main] SecureAreaPage - Clicking logout button
+2026-03-23 17:32:39 INFO  [main] BasePage - Clicking element: By.cssSelector: a.button.secondary.radius
+2026-03-23 17:32:40 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 17:32:40 INFO  [main] BaseTest - Closing browser
+2026-03-23 17:32:40 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 17:32:40 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 17:32:42 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 17:32:42 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 17:32:42 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 17:32:42 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 17:32:42 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 17:32:50 INFO  [main] LoginPage - Attempting invalid login with username: wronguser
+2026-03-23 17:32:50 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 17:32:50 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 17:32:50 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 17:32:51 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 17:32:51 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 17:32:51 INFO  [main] BaseTest - Closing browser
+2026-03-23 17:32:51 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 17:32:51 INFO  [main] BaseTest - Starting browser: chrome
+2026-03-23 17:32:52 INFO  [main] DriverFactory - Applying page load timeout: 10 seconds
+2026-03-23 17:32:52 INFO  [main] BaseTest - Browser started successfully
+2026-03-23 17:32:52 INFO  [main] TestListener - Starting test: verifyLoginFunctionality
+2026-03-23 17:32:52 INFO  [main] LoginTest - Executing login test with expected result: invaild
+2026-03-23 17:32:52 INFO  [main] LoginPage - Opening URL: https://the-internet.herokuapp.com/login
+2026-03-23 17:33:00 INFO  [main] LoginPage - Attempting invalid login with username: tomsmith 
+2026-03-23 17:33:00 INFO  [main] BasePage - Typing value into element: By.id: username
+2026-03-23 17:33:00 INFO  [main] BasePage - Typing value into element: By.id: password
+2026-03-23 17:33:00 INFO  [main] BasePage - Clicking element: By.cssSelector: button[type='submit']
+2026-03-23 17:33:01 INFO  [main] BasePage - Text captured from By.id: flash is: Your username is invalid! ×
+2026-03-23 17:33:01 INFO  [main] TestListener - Test passed: verifyLoginFunctionality
+2026-03-23 17:33:01 INFO  [main] BaseTest - Closing browser
+2026-03-23 17:33:01 INFO  [main] BaseTest - Browser closed successfully
+2026-03-23 17:33:01 INFO  [main] TestListener - ===== Test Suite Finished: LoginTests =====
